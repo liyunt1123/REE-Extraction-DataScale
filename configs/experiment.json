@@ -1,0 +1,18 @@
+{
+  "target_column": "logD",
+  "smiles_column": "smiles",
+  "baseline_smiles_column": "ExtractantSMILES",
+  "seeds": [42, 52, 62, 72, 82, 92, 102, 112, 122, 132],
+  "training_steps": 20,
+  "fixed_test_sizes": [128, 512, 1024],
+  "test_resamples": 200,
+  "stage_boundary_target": 3000,
+  "expansion_seeds": [42, 52, 62, 72, 82],
+  "expansion_steps": 20,
+  "expansion_budget": 3689,
+  "kernel_explain_rows": 80,
+  "kernel_background_rows": 8,
+  "kernel_random_coalitions": 200,
+  "tree_explain_rows": 500,
+  "stability_top_k": 10
+}
